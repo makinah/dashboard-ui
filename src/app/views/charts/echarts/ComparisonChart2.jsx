@@ -82,25 +82,25 @@ const ComparisonChart2 = ({ height }) => {
             {
                 type: 'bar',
                 itemStyle: {
-                    barBorderRadius: [10, 10, 0, 0],
+                    borderRadius: [10, 10, 0, 0],
                 },
             },
             {
                 type: 'bar',
                 itemStyle: {
-                    barBorderRadius: [10, 10, 0, 0],
+                    borderRadius: [10, 10, 0, 0],
                 },
             },
             {
                 type: 'bar',
                 itemStyle: {
-                    barBorderRadius: [10, 10, 0, 0],
+                    borderRadius: [10, 10, 0, 0],
                 },
             },
             {
                 type: 'bar',
                 itemStyle: {
-                    barBorderRadius: [10, 10, 0, 0],
+                    borderRadius: [10, 10, 0, 0],
                 },
             },
         ],
